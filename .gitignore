@@ -9,3 +9,15 @@ reports/*.json
 reports/spark_aggregates/
 .env
 .DS_Store
+node_modules/
+frontend/node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+.env
+.env.*
+!.env.example
